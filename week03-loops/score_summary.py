@@ -13,15 +13,26 @@
 # @mayankhassija ➜ /workspaces/mini-atlas (main) $ 
 
 scores = [72, 88, 95, 64, 90]
-
-# Uses a for loop to compute both the total of all scores and the count of scores >= 80.
-total = count = 0
-for i in scores:
-    total = total + i
-    if i >= 80:
-        count = count + 1
-# Prints the total, the average (total / len(scores)), and how many scores are >= 80.
-print(f"total = {total} average = {total / len (scores)} count = {count}")
+if len(scores) == 0:
+    print("Empty")
+else:
+    # Uses a for loop to compute both the total of all scores and the count of scores >= 80.
+    total = count = 0
+    for i in scores:
+        total = total + i
+        if i >= 80:
+            count = count + 1
+    # Prints the total, the average (total / len(scores)), and how many scores are >= 80.
+    average = total / len(scores)
+    print(f"total = {total} average = {average} count = {count}")
+    # summary status
+    if average >= 85:
+        print("Strong Class")
+    elif average >= 60:
+        print("Passing")
+    else:
+        print("Needs review")
 
 # @mayankhassija ➜ /workspaces/mini-atlas (main) $ /home/codespace/.python/current/bin/python3 /workspaces/mini-atlas/week03-loops/score_summary.py
 # total = 409 average = 81.8 count = 3
+# Passing
