@@ -62,4 +62,3 @@ else:
 # @mayankhassija ➜ /workspaces/mini-atlas (main) $ /home/codespace/.python/current/bin/python3 /workspaces/mini-atlas/week03-loops/score_summary.py
 # total = 409 average = 81.8 count = 3
 # Passing
-
