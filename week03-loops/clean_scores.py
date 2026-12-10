@@ -49,3 +49,49 @@ print(summarize_scores([]))
 # scores = [] , valid_total = 0, valid_count = 0, average = None, invalid_score = 0
 
 # @mayankhassija ➜ /workspaces/mini-atlas (main) $ 
+
+
+
+
+# Write a small function filter_valid_scores(scores) in week03-loops that builds and returns a new list of valid scores using a for loop and is_valid_score(score), then test it on [72, -5, 88, 105, 90] and [] and print the returned lists.
+
+def filter_valid_scores(scores):
+    valid_scores = []
+    for score in scores:
+        if is_valid_score(score):
+            valid_scores.append(score)
+    return valid_scores
+
+print(filter_valid_scores([72, -5, 88, 105, 90]), filter_valid_scores([]))
+
+
+# a function letter_grade(score) that returns "A" (>= 90), "B" (>= 80), "C" (>= 70), "D" (>= 60), or "F" (< 60), and test it on a few sample scores with print(...).
+
+def letter_grade(score):
+    if score >= 90:
+        return "A"
+    if score >= 80:
+        return "B"
+    if score >= 70:
+        return "C"
+    if score >= 60:
+        return "D"
+    if score < 60:
+        return "F"
+
+print(letter_grade(85))
+
+def summarize_valid_scores(raw_scores):
+    clean = filter_valid_scores(raw_scores)
+    summary = summarize_scores(clean)
+    grades = []
+    for score in clean:
+        grades.append(letter_grade(score))
+    return grades, summary
+
+
+raw_scores = [72, -5, 88, 105, 90, 65]
+grades, summary = summarize_valid_scores(raw_scores)
+
+print(grades, summary)
+
